@@ -201,4 +201,4 @@ public boolean canReach(Player player, BlockPos pos) {
 | `canConfigure`, `canOpenScreen` | See [Permissions](Permissions) |
 
 # Sneaking
-Clicks while sneaking never open the screen, so dismantling a block with sneak + wrench keeps working.
+Clicks while sneaking never open the screen.
