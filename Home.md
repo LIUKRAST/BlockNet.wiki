@@ -13,6 +13,8 @@ Players open the screen by clicking the block with a wrench.
 |---|---|
 | ![Settings of a garage door, with the default theme](images/garage-door-overview.png) | ![Settings of a cable grip, with a custom theme](images/cable-grip.png) |
 
+*Default theme may vary.*
+
 The two screens use the same library and the same kinds of settings. Only the theme and a few options are different. This wiki uses them as examples.
 
 # Pages

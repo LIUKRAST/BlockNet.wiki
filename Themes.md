@@ -4,6 +4,8 @@ A theme is the look of the screen: its sprites, its colors and its sizes. It is 
 |---|---|
 | ![Default theme](images/garage-door-visual-red.png) | ![A custom theme](images/bullwheel.png) |
 
+*Default theme may vary.*
+
 # Choosing a theme
 ```java
 @Override
