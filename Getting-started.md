@@ -22,8 +22,8 @@ dependencies {
 **26.3, NeoForge**
 ```gradle
 dependencies {
-    implementation(jarJar("net.liukrast:blocknet-neoforge-26.3:0.3.0") {
-        version { strictly "[0.3.0,0.4.0)"; prefer "0.3.0" }
+    implementation(jarJar("net.liukrast:blocknet-neoforge-26.3:0.3.1") {
+        version { strictly "[0.3.0,0.4.0)"; prefer "0.3.1" }
     })
 }
 ```
@@ -31,8 +31,8 @@ dependencies {
 **26.3, Fabric** (it also needs Fabric API)
 ```gradle
 dependencies {
-    implementation "net.liukrast:blocknet-fabric-26.3:0.3.0"
-    include "net.liukrast:blocknet-fabric-26.3:0.3.0"
+    implementation "net.liukrast:blocknet-fabric-26.3:0.3.1"
+    include "net.liukrast:blocknet-fabric-26.3:0.3.1"
 }
 ```
 
