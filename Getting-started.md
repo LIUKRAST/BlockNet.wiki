@@ -13,8 +13,8 @@ BlockNet is small, so the easiest way is to bundle it: players don't have to dow
 **1.21.1, NeoForge**
 ```gradle
 dependencies {
-    implementation(jarJar("net.liukrast:blocknet-1.21.1:0.3.0") {
-        version { strictly "[0.3.0,0.4.0)"; prefer "0.3.0" }
+    implementation(jarJar("net.liukrast:blocknet-1.21.1:0.3.1") {
+        version { strictly "[0.3.0,0.4.0)"; prefer "0.3.1" }
     })
 }
 ```

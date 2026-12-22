@@ -1,7 +1,13 @@
 BlockNet does nothing alone: it is used by other mods, which usually include it.
 
 # Opening it
-Hold a wrench and right click the block, without sneaking. The wrenches of most mods work. BlockNet has its own too, but without a recipe: a mod can add it to its creative tab, or you can use `/give @s blocknet:wrench`.
+Hold a wrench and right click the block, without sneaking. The wrenches of most mods work. BlockNet has its own too: since version 0.3.1 you can craft it, or find it in the creative tab "Tools & Utilities".
+
+| | | |
+|:-:|:-:|:-:|
+| Iron Ingot | | Iron Ingot |
+| | Iron Ingot | |
+| | Stick | |
 
 ![The settings of a garage door](images/garage-door-overview.png)
 
